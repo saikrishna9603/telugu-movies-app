@@ -1,0 +1,66 @@
+.favourites {
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Page heading */
+.favourites h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: #e5e7eb;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Empty state container */
+.favourites-empty {
+  text-align: center;
+  padding: 4rem 2.5rem;
+  background: linear-gradient(
+    135deg,
+    rgba(30, 41, 59, 0.8),
+    rgba(15, 23, 42, 0.9)
+  );
+  border-radius: 18px;
+  margin: 3rem auto;
+  max-width: 600px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(148, 163, 184, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+/* Empty state title */
+.favourites-empty h2 {
+  margin-bottom: 1rem;
+  font-size: 2.1rem;
+  color: #38bdf8; /* soft cyan accent */
+}
+
+/* Empty state text */
+.favourites-empty p {
+  color: #cbd5f5;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.movies-grid > * {
+  animation: fadeIn 0.4s ease-out forwards;
+}
